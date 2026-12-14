@@ -8,8 +8,9 @@ only; the judged run uses the default.
 import os
 
 LINE = (
-    "Monday in Miniature: do one ordinary thing half-size today\u2014"
-    "tiny toast, a short brave email, a walk to the corner and back."
+    "Monday in Miniature: shrink one thing to half-size\u2014"
+    "tiny toast, a brave one-line email, a walk to the corner; "
+    "tap a spoon twice: observed."
 )
 
 
